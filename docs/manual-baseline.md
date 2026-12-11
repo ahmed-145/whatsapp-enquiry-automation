@@ -55,7 +55,7 @@ is most of a working week spent on the first reply.
 | --- | --- | --- |
 | First reply | next working morning | seconds, at any hour |
 | Enquiries captured with area + budget | whoever remembered to write it down | 22 of 43 in the recorded run, every field attributed to the message that gave it |
-| Viewings booked | depends on the thread | 7 in the run, each with two reminders |
+| Viewings booked | depends on the thread | 7 in the run, with 12 reminders sent for them |
 | What it could not answer | invisible | named in the weekly report |
 | Cost | 3.2 hours a week at 43 enquiries | ~$0.85 a month in messages, plus a host |
 
