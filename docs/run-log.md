@@ -19,13 +19,15 @@ are regenerated deterministically by `enquiry/make_fixtures.py`.
 
 43 conversations, 65 inbound messages plus 2 webhook redeliveries, 88 messages
 sent to customers and 3 escalation notes to the duty agent, 12 reminders across
-7 bookings, in 0.18 s of wall clock.
+7 bookings, in 0.206 s of wall clock, as recorded in `run-log.json`.
 
 - **43 of 43** enquiries got a reply.
 - **22** gave at least one field (area, budget or timing); **18** gave enough to
   offer a viewing.
-- **7** booked a viewing. Each got a −24h and a −2h reminder, and re-running the
-  reminder job did not send a second one.
+- **7** booked a viewing. The run sent 12 reminders: 7 at −24h and 5 at −2h. The
+  two bookings for 9 December got only the −24h one, because the recorded window
+  ends before their −2h moment. Re-running the reminder job never sent a second
+  copy of the same reminder.
 - **4** opted out, each with one confirmation and then silence.
 - **3** went to a person: one asked for a human, one said "call me", one never
   became clear after the clarifying question.
