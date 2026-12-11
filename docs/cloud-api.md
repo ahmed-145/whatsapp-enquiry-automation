@@ -8,10 +8,24 @@ including what it costs and what will get a number banned.
 
 1. **A Meta Business account** (business.facebook.com), business-verified.
 2. **The WhatsApp product added** to an app in developers.facebook.com.
-3. **A phone number that is not on WhatsApp or WhatsApp Business already.** A
-   number that is currently active on WhatsApp cannot be moved onto the
-   platform until it is deleted from the app. This is the number customers will
-   see.
+3. **A phone number for the business.** Two routes, and they are not the same:
+   - **A number already on the WhatsApp Business app** can be kept. Meta's
+     coexistence flow (Embedded Signup for WhatsApp Business app users) connects
+     an existing Business app number to the Cloud API, keeps the chat history in
+     sync and lets the agency carry on replying one to one in the app. It is not
+     self-service: it runs through an eligible Solution Partner or Tech Provider,
+     the Business app must be version 2.24.17 or higher, and a number used by
+     both apps is capped at 20 messages per second. Messages sent through the
+     Cloud API are charged at Cloud API rates; messages sent from the Business
+     app stay free. Source:
+     https://developers.facebook.com/documentation/business-messaging/whatsapp/embedded-signup/onboarding-business-app-users
+   - **A number on personal WhatsApp** cannot be moved onto the platform. Use a
+     separate business line, or a dedicated test number for a pilot.
+
+   The first question for an agency is therefore which app its number is on
+   today, and the second is whether the provider it would go through is eligible
+   for coexistence. If neither route is open, run the pilot on a dedicated test
+   number.
 4. **A permanent token**: a system user with `whatsapp_business_messaging` and
    `whatsapp_business_management`, so the token does not expire every 24 hours.
 5. **The `phone_number_id`** of the business number (not the phone number
@@ -85,17 +99,25 @@ Sources:
   customer service window, rate card links)
 - the USD list-rate CSV linked from that page, retrieved 11 December 2026
 
-### What that means for an agency like the one in this demo
+### A worked scenario, not a quote
 
-| Item | Per month |
+Take an agency the size of the one in this demo: 43 enquiries in four days,
+about 320 a month, two replies each, roughly one in six turning into a booking.
+
+| Item | Per month, in this scenario |
 | --- | --- |
-| Enquiries | ~320 (43 in the recorded four days) |
-| Replies (service messages) | ~640, inside the 1,000 free tier: **$0.00** |
-| Bookings | ~51 |
-| Reminders (utility templates, mostly outside the window) | 102 x $0.0157 = **$1.60** |
+| Enquiries | ~320 |
+| Replies (service messages) | ~640, inside the 1,000 free tier: $0.00 |
+| Reminders (utility templates, mostly outside the 24-hour window) | ~100 delivered x $0.0157 = about **$1.60** |
 | Host | whatever you already pay; a $5 VPS is enough |
 | Meta business account | free |
 | Phone line | carrier cost, not Meta's |
+
+The $1.60 is a worked example for about 100 delivered utility reminders to UAE
+numbers, not a quote. The recipient market (Egypt is $0.0036 a message), the
+real mix of service and template messages, where the webhook is hosted, and
+anything a Solution Partner or Tech Provider charges on top all move that
+number.
 
 Above 1,000 service messages a month the arithmetic is simple: each extra reply
 is $0.0157 in the UAE, $0.0036 in Egypt. 3,000 service messages a month in the
