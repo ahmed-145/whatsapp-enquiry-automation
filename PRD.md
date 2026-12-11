@@ -94,14 +94,14 @@ Pricing checked against Meta's published rate card on 11 December 2026 (rates ef
 - **Service messages** (replies inside the 24-hour customer service window) cost **$0.0157 each in the UAE** and **$0.0036 each in Egypt**, after a **free tier of 1,000 service messages per business phone number per month**.
 - **Utility templates** (a reminder sent outside that 24-hour window) cost the same as utility: **$0.0157 in the UAE**, **$0.0036 in Egypt**, and are free when sent inside an open window.
 
-At this build's own volume: 43 enquiries in the recorded four-day window is about 75 a week, roughly 320 a month, two replies each, so about 640 service messages a month, which is **inside the 1,000 free tier: $0 in messaging**. Add about 51 bookings a month (the run's 7 in 43) with two reminders each, mostly outside the 24-hour window: 102 utility templates at $0.0157, **about $1.60 a month**. The demo itself runs on a laptop for nothing; a real deployment needs a small host (a $5 VPS is enough) and an HTTPS endpoint for the webhook.
+As a worked scenario rather than a quote: 43 enquiries in the recorded four-day window is about 320 a month, two replies each, so about 640 service messages, inside the 1,000 free tier, which means $0 for replies. Around 100 delivered utility reminders to UAE numbers at $0.0157 is about **$1.60 a month**. That figure is an example, not a quote: the recipient market (Egypt is $0.0036 a message), the real mix of service and template messages, where the webhook is hosted, and anything a Solution Partner or Tech Provider charges on top all move it. The demo itself runs on a laptop for nothing.
 
 What is not free: the Meta business account is free, the phone number is not necessarily (a business line costs whatever the carrier charges), and someone has to approve the reminder template once.
 
 ## 8. What a real deployment needs (and why a personal number is not an option)
 
 1. A Meta Business account, business-verified, with the WhatsApp product added.
-2. A phone number that is **not** currently on WhatsApp or WhatsApp Business. It becomes the business sender.
+2. A phone number for the business. If the agency already uses the WhatsApp Business app, Meta's coexistence flow can connect that same number to the Cloud API and keep the chat history in sync, but it runs through an eligible Solution Partner or Tech Provider, needs Business app 2.24.17 or higher, and caps a number used by both apps at 20 messages per second. A number on personal WhatsApp cannot be moved: use a separate business line, or a dedicated test number for a pilot.
 3. A permanent system-user token and the `phone_number_id` (the code reads both from environment variables).
 4. A public HTTPS endpoint for the webhook, plus the verify token handshake (`enquiry/cli.py webhook` implements it).
 5. An approved **utility template** for the reminder, since a reminder 24 hours before a viewing is outside the 24-hour window.
