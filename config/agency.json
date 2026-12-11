@@ -1,0 +1,330 @@
+{
+  "business": {
+    "name": "Marina & Co. Properties",
+    "city": "Dubai",
+    "timezone": "Asia/Dubai",
+    "hours": {
+      "weekdays": [
+        "Sat",
+        "Sun",
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu"
+      ],
+      "open": "09:00",
+      "close": "19:00",
+      "friday": "09:00-12:00"
+    },
+    "handoff_name": "the duty agent",
+    "handoff_phone": "+971500000000",
+    "reply_signature": ""
+  },
+  "areas": [
+    {
+      "name": "Dubai Marina",
+      "aliases": [
+        "dubai marina",
+        "marina",
+        "المارينا",
+        "مارينا"
+      ]
+    },
+    {
+      "name": "JVC",
+      "aliases": [
+        "jvc",
+        "jumeirah village circle",
+        "village circle",
+        "قرية جميرا"
+      ]
+    },
+    {
+      "name": "Business Bay",
+      "aliases": [
+        "business bay",
+        "bay",
+        "بزنس باي",
+        "بزنس"
+      ]
+    },
+    {
+      "name": "Downtown Dubai",
+      "aliases": [
+        "downtown",
+        "downtown dubai",
+        "وسط مدينة دبي",
+        "داون تاون"
+      ]
+    },
+    {
+      "name": "JBR",
+      "aliases": [
+        "jbr",
+        "jumeirah beach residence",
+        "شاطئ جميرا"
+      ]
+    },
+    {
+      "name": "Dubai Hills",
+      "aliases": [
+        "dubai hills",
+        "hills estate",
+        "دبي هيلز"
+      ]
+    }
+  ],
+  "deal_types": {
+    "sale_bands_aed": [
+      500000,
+      800000,
+      1200000,
+      2000000,
+      3500000
+    ],
+    "rent_bands_aed_per_year": [
+      45000,
+      65000,
+      90000,
+      130000
+    ]
+  },
+  "menu": "Hi {name}, thanks for messaging {agency}. I can help with three things:\n1. What is available in an area\n2. Prices, fees and paperwork\n3. Booking a viewing\nReply with a number, or just tell me the area, your budget and when you want to look.",
+  "missing_field_questions": {
+    "area": "Which area are you looking at? We cover {areas}.",
+    "budget": "What budget are you working with? A rough number is fine.",
+    "timing": "When would you like to start looking? This week, the weekend, or later?"
+  },
+  "viewing_slots": {
+    "offsets_days": [
+      1,
+      2,
+      3
+    ],
+    "times": [
+      "10:00",
+      "16:00"
+    ],
+    "max_offers": 2
+  },
+  "reminders": {
+    "offsets_hours": [
+      24,
+      2
+    ],
+    "texts": {
+      "24": "Reminder: your viewing in {area} is {when}. Reply 1 to confirm, 2 to move it.",
+      "2": "Your viewing in {area} is {when}, about two hours from now. Reply 1 to confirm, 2 to move it."
+    }
+  },
+  "escalation": {
+    "text": "Let me get {handoff} to pick this up. They will reply here, usually within the hour during {hours}.",
+    "max_clarifying_questions": 2
+  },
+  "faqs": [
+    {
+      "id": "commission",
+      "question": "What is your commission?",
+      "aliases": [
+        "commission",
+        "your fee",
+        "agency fee",
+        "what do you charge",
+        "عمولة",
+        "العموله",
+        "عمولتكم",
+        "عمولتك"
+      ],
+      "answer": "For a sale our commission is 2% of the price plus 5% VAT, paid by the buyer at transfer. For a rental it is 5% of the annual rent plus VAT, paid once at signing."
+    },
+    {
+      "id": "negotiable",
+      "question": "Is the price negotiable?",
+      "aliases": [
+        "negotiable",
+        "negotiate",
+        "discount",
+        "lower the price",
+        "best price",
+        "تفاوض",
+        "تخفيض",
+        "اقل سعر"
+      ],
+      "answer": "On most listings the owner has room to move, usually 2-5% on a sale if the offer is clean and the paperwork is ready. Send me the listing and I will tell you what the owner has accepted before."
+    },
+    {
+      "id": "furnished",
+      "question": "Is it furnished?",
+      "aliases": [
+        "furnished",
+        "unfurnished",
+        "furniture",
+        "مفروش",
+        "فرش",
+        "غير مفروش"
+      ],
+      "answer": "Both exist in most buildings. The listing states furnished or unfurnished, and for rentals we can usually get it furnished for about 5-8% more on the annual rent."
+    },
+    {
+      "id": "parking",
+      "question": "Is parking included?",
+      "aliases": [
+        "parking",
+        "garage",
+        "car park",
+        "باركنج",
+        "موقف",
+        "مواقف"
+      ],
+      "answer": "Most buildings we list include one allocated space in the service charge; a second space is usually 8,000-15,000 AED a year in Marina or Business Bay. The listing says how many are included."
+    },
+    {
+      "id": "service_charge",
+      "question": "What are the service charges, and who pays DEWA?",
+      "aliases": [
+        "service charge",
+        "service fees",
+        "dewa",
+        "utilities",
+        "bills",
+        "رسوم الخدمة",
+        "كهرباء",
+        "فواتير"
+      ],
+      "answer": "The owner pays the building service charge, typically 12-20 AED per square foot a year. DEWA, cooling and internet are in the tenant's or the new owner's name from handover, and we send the transfer steps in writing."
+    },
+    {
+      "id": "mortgage",
+      "question": "Can I get a mortgage or a payment plan?",
+      "aliases": [
+        "mortgage",
+        "bank finance",
+        "payment plan",
+        "instalment",
+        "installment",
+        "finance",
+        "تمويل",
+        "بنك",
+        "تقسيط",
+        "اقساط"
+      ],
+      "answer": "Yes. For residents most banks lend up to 80% of the value up to 5 million AED, and we work with two mortgage brokers who quote in a day. Some off-plan projects also offer a developer payment plan; we will say which listings have one."
+    },
+    {
+      "id": "freehold",
+      "question": "Can a foreign buyer own here?",
+      "aliases": [
+        "foreigner",
+        "foreign buyer",
+        "freehold",
+        "expat",
+        "residency",
+        "اجنبي",
+        "تملك حر",
+        "اقامة"
+      ],
+      "answer": "In the areas we cover, yes: Dubai Marina, JVC, Business Bay, Downtown, JBR and Dubai Hills are freehold, so any nationality can buy and the title goes in the buyer's name. A property purchase of 2 million AED or more also qualifies for a renewable residency visa."
+    },
+    {
+      "id": "viewing_hours",
+      "question": "When can I view?",
+      "aliases": [
+        "viewing time",
+        "viewing hours",
+        "opening hours",
+        "when can i view",
+        "when can i see",
+        "what time can i view",
+        "مواعيد المعاينة",
+        "امتى اقدر اشوف"
+      ],
+      "answer": "Viewings run Saturday to Thursday 9am to 7pm, and Friday morning. Same-day is usually possible if you message before 4pm; after that we book the next morning."
+    }
+  ],
+  "inventory": [
+    {
+      "area": "Dubai Marina",
+      "deal_type": "buy",
+      "from_aed": 1100000,
+      "to_aed": 4200000,
+      "listings": 14
+    },
+    {
+      "area": "Dubai Marina",
+      "deal_type": "rent",
+      "from_aed": 65000,
+      "to_aed": 180000,
+      "listings": 9
+    },
+    {
+      "area": "JVC",
+      "deal_type": "buy",
+      "from_aed": 480000,
+      "to_aed": 1900000,
+      "listings": 22
+    },
+    {
+      "area": "JVC",
+      "deal_type": "rent",
+      "from_aed": 42000,
+      "to_aed": 95000,
+      "listings": 11
+    },
+    {
+      "area": "Business Bay",
+      "deal_type": "buy",
+      "from_aed": 900000,
+      "to_aed": 3500000,
+      "listings": 18
+    },
+    {
+      "area": "Business Bay",
+      "deal_type": "rent",
+      "from_aed": 60000,
+      "to_aed": 160000,
+      "listings": 12
+    },
+    {
+      "area": "Downtown Dubai",
+      "deal_type": "buy",
+      "from_aed": 1500000,
+      "to_aed": 9000000,
+      "listings": 7
+    },
+    {
+      "area": "Downtown Dubai",
+      "deal_type": "rent",
+      "from_aed": 85000,
+      "to_aed": 260000,
+      "listings": 5
+    },
+    {
+      "area": "JBR",
+      "deal_type": "buy",
+      "from_aed": 1300000,
+      "to_aed": 5000000,
+      "listings": 6
+    },
+    {
+      "area": "JBR",
+      "deal_type": "rent",
+      "from_aed": 75000,
+      "to_aed": 200000,
+      "listings": 4
+    },
+    {
+      "area": "Dubai Hills",
+      "deal_type": "buy",
+      "from_aed": 1400000,
+      "to_aed": 6500000,
+      "listings": 10
+    },
+    {
+      "area": "Dubai Hills",
+      "deal_type": "rent",
+      "from_aed": 90000,
+      "to_aed": 240000,
+      "listings": 6
+    }
+  ]
+}
