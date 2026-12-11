@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.db
+runs/*/outbound.jsonl
+runs/*/fixtures.json
+.DS_Store
