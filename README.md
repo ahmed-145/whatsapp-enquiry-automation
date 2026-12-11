@@ -25,14 +25,14 @@ The demo writes a transcript, a machine-readable run log, a leads CSV, a reminde
 | Leads captured (at least one field) | 22 |
 | Leads qualified (area + budget + timing) | 18 |
 | Viewings booked | 7 |
-| Reminders sent | 12 (5 at −24h, 5 at −2h, none twice) |
+| Reminders sent | 12 (7 at −24h, 5 at −2h, none sent twice) |
 | Handed to a person | 3 |
 | Opted out | 4 |
 | Handled with no person involved | 40 |
 | Duplicate deliveries dropped | 2 |
 | Spam filtered with no reply | 1 |
 | Questions it could not answer | 2, named in the weekly report |
-| Whole run | 0.18 s |
+| Whole run | 0.206 s, as recorded in `run-log.json` |
 
 ## How it works
 
@@ -75,12 +75,16 @@ and the handoff number. The code does not contain a single property fact.
 
 ## Pointing it at real WhatsApp
 
-`docs/cloud-api.md` has the full path: Meta Business account, a number that is
-not already on WhatsApp, a permanent system-user token, an HTTPS webhook, and an
-approved utility template for the reminder. It also has the current per-message
-rates (UAE service $0.0157, Egypt $0.0036 after 1,000 free service messages a
-month) and, plainly, why automating a personal number with an unofficial library
-gets the line banned.
+`docs/cloud-api.md` has the full path: a Meta Business account, a permanent
+system-user token, an HTTPS webhook, an approved utility template for the
+reminder, and the number question. That last one is not always "get a new
+number": a line already on the WhatsApp Business app can be kept through Meta's
+coexistence flow, which runs through an eligible Solution Partner or Tech
+Provider rather than self-service. A number on personal WhatsApp cannot be
+moved, so the pilot runs on a dedicated test number. It also has the current
+per-message rates (UAE service $0.0157, Egypt $0.0036 after 1,000 free service
+messages a month) and, plainly, why automating a personal number with an
+unofficial library gets the line banned.
 
 ## What it does not do
 
