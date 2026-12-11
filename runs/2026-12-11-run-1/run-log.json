@@ -1,0 +1,1229 @@
+{
+  "run_id": "2026-12-11-run-1",
+  "generated_at": "2026-12-11T18:17:46.724309+04:00",
+  "config": "/downloads/whatsapp-enquiry-automation/config/agency.json",
+  "wall_clock_seconds": 0.206,
+  "conversations": 43,
+  "inbound_messages": 67,
+  "outbound_messages": 91,
+  "reminders": [
+    {
+      "booking_id": "bk-4501-202612061000",
+      "wa_id": "+971501234501",
+      "offset_hours": 24,
+      "sent_at": "2026-12-05T12:00:00+04:00",
+      "body": "Reminder: your viewing in Dubai Marina is Sun 06 Dec at 10:00. Reply 1 to confirm, 2 to move it.",
+      "delivered": true
+    },
+    {
+      "booking_id": "bk-4510-202612061000",
+      "wa_id": "+971501234510",
+      "offset_hours": 24,
+      "sent_at": "2026-12-05T12:00:00+04:00",
+      "body": "Reminder: your viewing in JBR is Sun 06 Dec at 10:00. Reply 1 to confirm, 2 to move it.",
+      "delivered": true
+    },
+    {
+      "booking_id": "bk-4501-202612061000",
+      "wa_id": "+971501234501",
+      "offset_hours": 2,
+      "sent_at": "2026-12-06T08:00:00+04:00",
+      "body": "Your viewing in Dubai Marina is Sun 06 Dec at 10:00, about two hours from now. Reply 1 to confirm, 2 to move it.",
+      "delivered": true
+    },
+    {
+      "booking_id": "bk-4510-202612061000",
+      "wa_id": "+971501234510",
+      "offset_hours": 2,
+      "sent_at": "2026-12-06T08:00:00+04:00",
+      "body": "Your viewing in JBR is Sun 06 Dec at 10:00, about two hours from now. Reply 1 to confirm, 2 to move it.",
+      "delivered": true
+    },
+    {
+      "booking_id": "bk-4518-202612081000",
+      "wa_id": "+971501234518",
+      "offset_hours": 24,
+      "sent_at": "2026-12-07T12:00:00+04:00",
+      "body": "Reminder: your viewing in Business Bay is Tue 08 Dec at 10:00. Reply 1 to confirm, 2 to move it.",
+      "delivered": true
+    },
+    {
+      "booking_id": "bk-4521-202612081000",
+      "wa_id": "+971501234521",
+      "offset_hours": 24,
+      "sent_at": "2026-12-07T12:00:00+04:00",
+      "body": "Reminder: your viewing in Dubai Hills is Tue 08 Dec at 10:00. Reply 1 to confirm, 2 to move it.",
+      "delivered": true
+    },
+    {
+      "booking_id": "bk-4526-202612081000",
+      "wa_id": "+971501234526",
+      "offset_hours": 24,
+      "sent_at": "2026-12-07T12:00:00+04:00",
+      "body": "Reminder: your viewing in JVC is Tue 08 Dec at 10:00. Reply 1 to confirm, 2 to move it.",
+      "delivered": true
+    },
+    {
+      "booking_id": "bk-4518-202612081000",
+      "wa_id": "+971501234518",
+      "offset_hours": 2,
+      "sent_at": "2026-12-08T08:00:00+04:00",
+      "body": "Your viewing in Business Bay is Tue 08 Dec at 10:00, about two hours from now. Reply 1 to confirm, 2 to move it.",
+      "delivered": true
+    },
+    {
+      "booking_id": "bk-4521-202612081000",
+      "wa_id": "+971501234521",
+      "offset_hours": 2,
+      "sent_at": "2026-12-08T08:00:00+04:00",
+      "body": "Your viewing in Dubai Hills is Tue 08 Dec at 10:00, about two hours from now. Reply 1 to confirm, 2 to move it.",
+      "delivered": true
+    },
+    {
+      "booking_id": "bk-4526-202612081000",
+      "wa_id": "+971501234526",
+      "offset_hours": 2,
+      "sent_at": "2026-12-08T08:00:00+04:00",
+      "body": "Your viewing in JVC is Tue 08 Dec at 10:00, about two hours from now. Reply 1 to confirm, 2 to move it.",
+      "delivered": true
+    },
+    {
+      "booking_id": "bk-4541-202612091000",
+      "wa_id": "+971501234541",
+      "offset_hours": 24,
+      "sent_at": "2026-12-08T12:00:00+04:00",
+      "body": "Reminder: your viewing in Downtown Dubai is Wed 09 Dec at 10:00. Reply 1 to confirm, 2 to move it.",
+      "delivered": true
+    },
+    {
+      "booking_id": "bk-4542-202612091000",
+      "wa_id": "+971501234542",
+      "offset_hours": 24,
+      "sent_at": "2026-12-08T12:00:00+04:00",
+      "body": "Reminder: your viewing in JVC is Wed 09 Dec at 10:00. Reply 1 to confirm, 2 to move it.",
+      "delivered": true
+    }
+  ],
+  "report": {
+    "window": {
+      "since": "2026-12-05T00:00:00+04:00",
+      "until": "2026-12-08T23:59:59+04:00"
+    },
+    "enquiries": 43,
+    "messages_in": 65,
+    "messages_out": 88,
+    "enquiries_with_a_reply": 43,
+    "leads_captured": 22,
+    "leads_qualified": 18,
+    "bookings": 7,
+    "reminders_sent": 12,
+    "escalated_to_a_person": 3,
+    "opted_out": 4,
+    "handled_without_a_person": 40,
+    "duplicate_deliveries_dropped": 2,
+    "spam_filtered": 1,
+    "unanswered_questions": 2,
+    "unanswered_samples": [
+      "i mean taking over the listing and handling the guests",
+      "hello?"
+    ],
+    "faq_hits": {
+      "commission": 3,
+      "furnished": 3,
+      "mortgage": 2,
+      "negotiable": 2,
+      "parking": 2,
+      "freehold": 1,
+      "service_charge": 1,
+      "viewing_hours": 1
+    }
+  },
+  "timeline": [
+    {
+      "wa_id": "+971501234501",
+      "name": "Sara Al Marzooqi",
+      "ts": "2026-12-05T09:05:00+04:00",
+      "in": "Hi, saw the 1BR in Dubai Marina. Budget 1.2m. Can I view this week?",
+      "out": [
+        {
+          "to": "+971501234501",
+          "kind": "text",
+          "body": "Thanks. We have units in Dubai Marina in that range. Two viewing slots are open:\n1. Sun 06 Dec, 10:00\n2. Mon 07 Dec, 10:00\nReply 1 or 2 to take one, or tell me a time that suits you better.",
+          "delivered": true,
+          "message_id": "sim-0001"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234501",
+      "name": "Sara Al Marzooqi",
+      "ts": "2026-12-05T09:07:00+04:00",
+      "in": "1",
+      "out": [
+        {
+          "to": "+971501234501",
+          "kind": "text",
+          "body": "Booked: Dubai Marina on Sun 06 Dec, 10:00. I will send a reminder before it. Reply 2 to move it, or ask me anything in the meantime.",
+          "delivered": true,
+          "message_id": "sim-0002"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234502",
+      "name": "James Whitfield",
+      "ts": "2026-12-05T09:41:00+04:00",
+      "in": "hello, looking for a 2 bed in business bay, budget 1.8m, viewing this weekend",
+      "out": [
+        {
+          "to": "+971501234502",
+          "kind": "text",
+          "body": "Thanks. We have units in Business Bay in that range. Two viewing slots are open:\n1. Sun 06 Dec, 10:00\n2. Mon 07 Dec, 10:00\nReply 1 or 2 to take one, or tell me a time that suits you better.",
+          "delivered": true,
+          "message_id": "sim-0003"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234503",
+      "name": "Fatima Hassan",
+      "ts": "2026-12-05T10:12:00+04:00",
+      "in": "السلام عليكم، عايزة شقة في قرية جميرا بميزانية 700 الف، معاينة بكرة",
+      "out": [
+        {
+          "to": "+971501234503",
+          "kind": "text",
+          "body": "Thanks. We have units in JVC in that range. Two viewing slots are open:\n1. Sun 06 Dec, 10:00\n2. Mon 07 Dec, 10:00\nReply 1 or 2 to take one, or tell me a time that suits you better.",
+          "delivered": true,
+          "message_id": "sim-0004"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234504",
+      "name": "Omar Khalil",
+      "ts": "2026-12-05T11:03:00+04:00",
+      "in": "what is your commission?",
+      "out": [
+        {
+          "to": "+971501234504",
+          "kind": "text",
+          "body": "For a sale our commission is 2% of the price plus 5% VAT, paid by the buyer at transfer. For a rental it is 5% of the annual rent plus VAT, paid once at signing.",
+          "delivered": true,
+          "message_id": "sim-0005"
+        },
+        {
+          "to": "+971501234504",
+          "kind": "text",
+          "body": "Hi Omar Khalil, thanks for messaging Marina & Co. Properties. I can help with three things:\n1. What is available in an area\n2. Prices, fees and paperwork\n3. Booking a viewing\nReply with a number, or just tell me the area, your budget and when you want to look.",
+          "delivered": true,
+          "message_id": "sim-0006"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234505",
+      "name": "Priya Nair",
+      "ts": "2026-12-05T11:48:00+04:00",
+      "in": "is parking included?",
+      "out": [
+        {
+          "to": "+971501234505",
+          "kind": "text",
+          "body": "Most buildings we list include one allocated space in the service charge; a second space is usually 8,000-15,000 AED a year in Marina or Business Bay. The listing says how many are included.",
+          "delivered": true,
+          "message_id": "sim-0007"
+        },
+        {
+          "to": "+971501234505",
+          "kind": "text",
+          "body": "Hi Priya Nair, thanks for messaging Marina & Co. Properties. I can help with three things:\n1. What is available in an area\n2. Prices, fees and paperwork\n3. Booking a viewing\nReply with a number, or just tell me the area, your budget and when you want to look.",
+          "delivered": true,
+          "message_id": "sim-0008"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234505",
+      "name": "Priya Nair",
+      "ts": "2026-12-05T11:52:00+04:00",
+      "in": "and is it furnished?",
+      "out": [
+        {
+          "to": "+971501234505",
+          "kind": "text",
+          "body": "Both exist in most buildings. The listing states furnished or unfurnished, and for rentals we can usually get it furnished for about 5-8% more on the annual rent.",
+          "delivered": true,
+          "message_id": "sim-0009"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234506",
+      "name": "Daniel Osei",
+      "ts": "2026-12-05T13:20:00+04:00",
+      "in": "3 bed jvc under 900k",
+      "out": [
+        {
+          "to": "+971501234506",
+          "kind": "text",
+          "body": "Thanks. We have units in JVC in that range. Two viewing slots are open:\n1. Sun 06 Dec, 10:00\n2. Mon 07 Dec, 10:00\nReply 1 or 2 to take one, or tell me a time that suits you better.",
+          "delivered": true,
+          "message_id": "sim-0010"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234506",
+      "name": "Daniel Osei",
+      "ts": "2026-12-05T13:20:00+04:00",
+      "in": "3 bed jvc under 900k",
+      "out": []
+    },
+    {
+      "wa_id": "+971501234507",
+      "name": "Layla Ibrahim",
+      "ts": "2026-12-05T14:02:00+04:00",
+      "in": "do you have anything in downtown under 1m?",
+      "out": [
+        {
+          "to": "+971501234507",
+          "kind": "text",
+          "body": "Honest answer: the lowest we have in Downtown Dubai right now is about AED 1.5m. If you can stretch to that I will send the options; if not, tell me and I will show you the closest area that fits your budget.",
+          "delivered": true,
+          "message_id": "sim-0011"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234507",
+      "name": "Layla Ibrahim",
+      "ts": "2026-12-05T14:04:00+04:00",
+      "in": "what about 1.6m then",
+      "out": [
+        {
+          "to": "+971501234507",
+          "kind": "text",
+          "body": "Thanks. We have units in Downtown Dubai in that range. Two viewing slots are open:\n1. Sun 06 Dec, 10:00\n2. Mon 07 Dec, 10:00\nReply 1 or 2 to take one, or tell me a time that suits you better.",
+          "delivered": true,
+          "message_id": "sim-0012"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234508",
+      "name": "Ahmed Salem",
+      "ts": "2026-12-05T15:30:00+04:00",
+      "in": "stop",
+      "out": [
+        {
+          "to": "+971501234508",
+          "kind": "text",
+          "body": "Understood. I have taken you off the list and you will not hear from me again. If you ever need us, message this number.",
+          "delivered": true,
+          "message_id": "sim-0013"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234509",
+      "name": "Nadia Farouk",
+      "ts": "2026-12-05T16:11:00+04:00",
+      "in": "can i speak to a human please, this is about a viewing",
+      "out": [
+        {
+          "to": "+971501234509",
+          "kind": "text",
+          "body": "Let me get the duty agent to pick this up. They will reply here, usually within the hour during 09:00-19:00 Sat-Thu, 09:00-12:00 Fri.",
+          "delivered": true,
+          "message_id": "sim-0015"
+        },
+        {
+          "to": "+971500000000",
+          "kind": "agent_note",
+          "body": "Escalation: Nadia Farouk (+971501234509). area=- budget=- timing=- deal=- score=0. Reason: asked for a person. Last message: can i speak to a human please, this is about a viewing",
+          "delivered": true,
+          "message_id": "sim-0014"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234510",
+      "name": "Tom Becker",
+      "ts": "2026-12-05T17:02:00+04:00",
+      "in": "hi",
+      "out": [
+        {
+          "to": "+971501234510",
+          "kind": "text",
+          "body": "Hi Tom Becker, thanks for messaging Marina & Co. Properties. I can help with three things:\n1. What is available in an area\n2. Prices, fees and paperwork\n3. Booking a viewing\nReply with a number, or just tell me the area, your budget and when you want to look.",
+          "delivered": true,
+          "message_id": "sim-0016"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234510",
+      "name": "Tom Becker",
+      "ts": "2026-12-05T17:05:00+04:00",
+      "in": "jbr, 2m, asap",
+      "out": [
+        {
+          "to": "+971501234510",
+          "kind": "text",
+          "body": "Thanks. We have units in JBR in that range. Two viewing slots are open:\n1. Sun 06 Dec, 10:00\n2. Mon 07 Dec, 10:00\nReply 1 or 2 to take one, or tell me a time that suits you better.",
+          "delivered": true,
+          "message_id": "sim-0017"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234510",
+      "name": "Tom Becker",
+      "ts": "2026-12-05T17:08:00+04:00",
+      "in": "1",
+      "out": [
+        {
+          "to": "+971501234510",
+          "kind": "text",
+          "body": "Booked: JBR on Sun 06 Dec, 10:00. I will send a reminder before it. Reply 2 to move it, or ask me anything in the meantime.",
+          "delivered": true,
+          "message_id": "sim-0018"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234511",
+      "name": "Mariam Al Suwaidi",
+      "ts": "2026-12-05T18:20:00+04:00",
+      "in": "كم عمولتكم على الايجار؟",
+      "out": [
+        {
+          "to": "+971501234511",
+          "kind": "text",
+          "body": "For a sale our commission is 2% of the price plus 5% VAT, paid by the buyer at transfer. For a rental it is 5% of the annual rent plus VAT, paid once at signing.",
+          "delivered": true,
+          "message_id": "sim-0019"
+        },
+        {
+          "to": "+971501234511",
+          "kind": "text",
+          "body": "Hi Mariam Al Suwaidi, thanks for messaging Marina & Co. Properties. I can help with three things:\n1. What is available in an area\n2. Prices, fees and paperwork\n3. Booking a viewing\nReply with a number, or just tell me the area, your budget and when you want to look.",
+          "delivered": true,
+          "message_id": "sim-0020"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234512",
+      "name": "Karan Mehta",
+      "ts": "2026-12-05T19:44:00+04:00",
+      "in": "do you work with banks for a mortgage?",
+      "out": [
+        {
+          "to": "+971501234512",
+          "kind": "text",
+          "body": "Yes. For residents most banks lend up to 80% of the value up to 5 million AED, and we work with two mortgage brokers who quote in a day. Some off-plan projects also offer a developer payment plan; we will say which listings have one.",
+          "delivered": true,
+          "message_id": "sim-0021"
+        },
+        {
+          "to": "+971501234512",
+          "kind": "text",
+          "body": "Hi Karan Mehta, thanks for messaging Marina & Co. Properties. I can help with three things:\n1. What is available in an area\n2. Prices, fees and paperwork\n3. Booking a viewing\nReply with a number, or just tell me the area, your budget and when you want to look.",
+          "delivered": true,
+          "message_id": "sim-0022"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234513",
+      "name": "Grace Mensah",
+      "ts": "2026-12-05T21:15:00+04:00",
+      "in": "can i book a viewing tomorrow?",
+      "out": [
+        {
+          "to": "+971501234513",
+          "kind": "text",
+          "body": "Which area are you looking at? We cover Dubai Marina, JVC, Business Bay, Downtown Dubai, JBR and Dubai Hills.",
+          "delivered": true,
+          "message_id": "sim-0023"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234513",
+      "name": "Grace Mensah",
+      "ts": "2026-12-05T21:18:00+04:00",
+      "in": "marina",
+      "out": [
+        {
+          "to": "+971501234513",
+          "kind": "text",
+          "body": "What budget are you working with? A rough number is fine.",
+          "delivered": true,
+          "message_id": "sim-0024"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234513",
+      "name": "Grace Mensah",
+      "ts": "2026-12-05T21:19:00+04:00",
+      "in": "1.5m",
+      "out": [
+        {
+          "to": "+971501234513",
+          "kind": "text",
+          "body": "Thanks. We have units in Dubai Marina in that range. Two viewing slots are open:\n1. Sun 06 Dec, 10:00\n2. Mon 07 Dec, 10:00\nReply 1 or 2 to take one, or tell me a time that suits you better.",
+          "delivered": true,
+          "message_id": "sim-0025"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234514",
+      "name": "Yousef Haddad",
+      "ts": "2026-12-06T08:55:00+04:00",
+      "in": "what time can i view",
+      "out": [
+        {
+          "to": "+971501234514",
+          "kind": "text",
+          "body": "Viewings run Saturday to Thursday 9am to 7pm, and Friday morning. Same-day is usually possible if you message before 4pm; after that we book the next morning.",
+          "delivered": true,
+          "message_id": "sim-0026"
+        },
+        {
+          "to": "+971501234514",
+          "kind": "text",
+          "body": "Hi Yousef Haddad, thanks for messaging Marina & Co. Properties. I can help with three things:\n1. What is available in an area\n2. Prices, fees and paperwork\n3. Booking a viewing\nReply with a number, or just tell me the area, your budget and when you want to look.",
+          "delivered": true,
+          "message_id": "sim-0027"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234515",
+      "name": "Elena Petrova",
+      "ts": "2026-12-06T09:30:00+04:00",
+      "in": "is the price negotiable on the marina one?",
+      "out": [
+        {
+          "to": "+971501234515",
+          "kind": "text",
+          "body": "On most listings the owner has room to move, usually 2-5% on a sale if the offer is clean and the paperwork is ready. Send me the listing and I will tell you what the owner has accepted before.",
+          "delivered": true,
+          "message_id": "sim-0028"
+        },
+        {
+          "to": "+971501234515",
+          "kind": "text",
+          "body": "Hi Elena Petrova, thanks for messaging Marina & Co. Properties. I can help with three things:\n1. What is available in an area\n2. Prices, fees and paperwork\n3. Booking a viewing\nReply with a number, or just tell me the area, your budget and when you want to look.",
+          "delivered": true,
+          "message_id": "sim-0029"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234516",
+      "name": "Bilal Chaudhry",
+      "ts": "2026-12-06T10:05:00+04:00",
+      "in": "jvc 650k rent, 2 bed",
+      "out": [
+        {
+          "to": "+971501234516",
+          "kind": "text",
+          "body": "Thanks. We have units in JVC in that range. Two viewing slots are open:\n1. Mon 07 Dec, 10:00\n2. Tue 08 Dec, 10:00\nReply 1 or 2 to take one, or tell me a time that suits you better.",
+          "delivered": true,
+          "message_id": "sim-0030"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234517",
+      "name": "Sophie Laurent",
+      "ts": "2026-12-06T11:20:00+04:00",
+      "in": "hi, is the building freehold? can a foreigner buy?",
+      "out": [
+        {
+          "to": "+971501234517",
+          "kind": "text",
+          "body": "In the areas we cover, yes: Dubai Marina, JVC, Business Bay, Downtown, JBR and Dubai Hills are freehold, so any nationality can buy and the title goes in the buyer's name. A property purchase of 2 million AED or more also qualifies for a renewable residency visa.",
+          "delivered": true,
+          "message_id": "sim-0031"
+        },
+        {
+          "to": "+971501234517",
+          "kind": "text",
+          "body": "Hi Sophie Laurent, thanks for messaging Marina & Co. Properties. I can help with three things:\n1. What is available in an area\n2. Prices, fees and paperwork\n3. Booking a viewing\nReply with a number, or just tell me the area, your budget and when you want to look.",
+          "delivered": true,
+          "message_id": "sim-0032"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234518",
+      "name": "Mohamed Adel",
+      "ts": "2026-12-06T12:40:00+04:00",
+      "in": "عايز اشوف حاجة في بزنس باي، 1.5 مليون، الاسبوع ده",
+      "out": [
+        {
+          "to": "+971501234518",
+          "kind": "text",
+          "body": "Thanks. We have units in Business Bay in that range. Two viewing slots are open:\n1. Mon 07 Dec, 10:00\n2. Tue 08 Dec, 10:00\nReply 1 or 2 to take one, or tell me a time that suits you better.",
+          "delivered": true,
+          "message_id": "sim-0033"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234518",
+      "name": "Mohamed Adel",
+      "ts": "2026-12-06T12:43:00+04:00",
+      "in": "2",
+      "out": [
+        {
+          "to": "+971501234518",
+          "kind": "text",
+          "body": "Booked: Business Bay on Tue 08 Dec, 10:00. I will send a reminder before it. Reply 2 to move it, or ask me anything in the meantime.",
+          "delivered": true,
+          "message_id": "sim-0034"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234519",
+      "name": "Rania Mostafa",
+      "ts": "2026-12-06T13:15:00+04:00",
+      "in": "what are the service charges and who pays dewa?",
+      "out": [
+        {
+          "to": "+971501234519",
+          "kind": "text",
+          "body": "The owner pays the building service charge, typically 12-20 AED per square foot a year. DEWA, cooling and internet are in the tenant's or the new owner's name from handover, and we send the transfer steps in writing.",
+          "delivered": true,
+          "message_id": "sim-0035"
+        },
+        {
+          "to": "+971501234519",
+          "kind": "text",
+          "body": "Hi Rania Mostafa, thanks for messaging Marina & Co. Properties. I can help with three things:\n1. What is available in an area\n2. Prices, fees and paperwork\n3. Booking a viewing\nReply with a number, or just tell me the area, your budget and when you want to look.",
+          "delivered": true,
+          "message_id": "sim-0036"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234520",
+      "name": "Chris Doyle",
+      "ts": "2026-12-06T14:02:00+04:00",
+      "in": "SELL YOUR PROPERTY FAST!!! best leads in dubai, visit cheap-deals.example",
+      "out": []
+    },
+    {
+      "wa_id": "+971501234520",
+      "name": "Chris Doyle",
+      "ts": "2026-12-06T14:20:00+04:00",
+      "in": "hello?? anyone there",
+      "out": [
+        {
+          "to": "+971501234520",
+          "kind": "text",
+          "body": "Hi Chris Doyle, thanks for messaging Marina & Co. Properties. I can help with three things:\n1. What is available in an area\n2. Prices, fees and paperwork\n3. Booking a viewing\nReply with a number, or just tell me the area, your budget and when you want to look.",
+          "delivered": true,
+          "message_id": "sim-0037"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234521",
+      "name": "Aisha Rahman",
+      "ts": "2026-12-06T15:10:00+04:00",
+      "in": "hello",
+      "out": [
+        {
+          "to": "+971501234521",
+          "kind": "text",
+          "body": "Hi Aisha Rahman, thanks for messaging Marina & Co. Properties. I can help with three things:\n1. What is available in an area\n2. Prices, fees and paperwork\n3. Booking a viewing\nReply with a number, or just tell me the area, your budget and when you want to look.",
+          "delivered": true,
+          "message_id": "sim-0038"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234521",
+      "name": "Aisha Rahman",
+      "ts": "2026-12-06T15:13:00+04:00",
+      "in": "dubai hills 3m buy",
+      "out": [
+        {
+          "to": "+971501234521",
+          "kind": "text",
+          "body": "Thanks. We have units in Dubai Hills in that range. Two viewing slots are open:\n1. Mon 07 Dec, 10:00\n2. Tue 08 Dec, 10:00\nReply 1 or 2 to take one, or tell me a time that suits you better.",
+          "delivered": true,
+          "message_id": "sim-0039"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234521",
+      "name": "Aisha Rahman",
+      "ts": "2026-12-06T15:16:00+04:00",
+      "in": "2",
+      "out": [
+        {
+          "to": "+971501234521",
+          "kind": "text",
+          "body": "Booked: Dubai Hills on Tue 08 Dec, 10:00. I will send a reminder before it. Reply 2 to move it, or ask me anything in the meantime.",
+          "delivered": true,
+          "message_id": "sim-0040"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234522",
+      "name": "Victor Nguyen",
+      "ts": "2026-12-06T16:40:00+04:00",
+      "in": "unsubscribe",
+      "out": [
+        {
+          "to": "+971501234522",
+          "kind": "text",
+          "body": "Understood. I have taken you off the list and you will not hear from me again. If you ever need us, message this number.",
+          "delivered": true,
+          "message_id": "sim-0041"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234523",
+      "name": "Hala Zayed",
+      "ts": "2026-12-06T17:05:00+04:00",
+      "in": "is it furnished?",
+      "out": [
+        {
+          "to": "+971501234523",
+          "kind": "text",
+          "body": "Both exist in most buildings. The listing states furnished or unfurnished, and for rentals we can usually get it furnished for about 5-8% more on the annual rent.",
+          "delivered": true,
+          "message_id": "sim-0042"
+        },
+        {
+          "to": "+971501234523",
+          "kind": "text",
+          "body": "Hi Hala Zayed, thanks for messaging Marina & Co. Properties. I can help with three things:\n1. What is available in an area\n2. Prices, fees and paperwork\n3. Booking a viewing\nReply with a number, or just tell me the area, your budget and when you want to look.",
+          "delivered": true,
+          "message_id": "sim-0043"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234523",
+      "name": "Hala Zayed",
+      "ts": "2026-12-06T17:09:00+04:00",
+      "in": "and parking?",
+      "out": [
+        {
+          "to": "+971501234523",
+          "kind": "text",
+          "body": "Most buildings we list include one allocated space in the service charge; a second space is usually 8,000-15,000 AED a year in Marina or Business Bay. The listing says how many are included.",
+          "delivered": true,
+          "message_id": "sim-0044"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234524",
+      "name": "Faisal Al Qahtani",
+      "ts": "2026-12-06T18:30:00+04:00",
+      "in": "مارينا، 2 مليون، معاينة",
+      "out": [
+        {
+          "to": "+971501234524",
+          "kind": "text",
+          "body": "When would you like to start looking? This week, the weekend, or later?",
+          "delivered": true,
+          "message_id": "sim-0045"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234525",
+      "name": "Isabel Costa",
+      "ts": "2026-12-06T19:12:00+04:00",
+      "in": "1 bed marina under 800k?",
+      "out": [
+        {
+          "to": "+971501234525",
+          "kind": "text",
+          "body": "Honest answer: the lowest we have in Dubai Marina right now is about AED 1.1m. If you can stretch to that I will send the options; if not, tell me and I will show you the closest area that fits your budget.",
+          "delivered": true,
+          "message_id": "sim-0046"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234526",
+      "name": "Yusra Khan",
+      "ts": "2026-12-07T09:02:00+04:00",
+      "in": "hi, looking to rent in jvc, budget 50k a year, weekend viewing",
+      "out": [
+        {
+          "to": "+971501234526",
+          "kind": "text",
+          "body": "Thanks. We have units in JVC in that range. Two viewing slots are open:\n1. Tue 08 Dec, 10:00\n2. Wed 09 Dec, 10:00\nReply 1 or 2 to take one, or tell me a time that suits you better.",
+          "delivered": true,
+          "message_id": "sim-0047"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234526",
+      "name": "Yusra Khan",
+      "ts": "2026-12-07T09:06:00+04:00",
+      "in": "1",
+      "out": [
+        {
+          "to": "+971501234526",
+          "kind": "text",
+          "body": "Booked: JVC on Tue 08 Dec, 10:00. I will send a reminder before it. Reply 2 to move it, or ask me anything in the meantime.",
+          "delivered": true,
+          "message_id": "sim-0048"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234527",
+      "name": "Peter Novak",
+      "ts": "2026-12-07T09:48:00+04:00",
+      "in": "hello, 2 bed in marina for rent, 90k, viewing saturday",
+      "out": [
+        {
+          "to": "+971501234527",
+          "kind": "text",
+          "body": "Thanks. We have units in Dubai Marina in that range. Two viewing slots are open:\n1. Tue 08 Dec, 10:00\n2. Wed 09 Dec, 10:00\nReply 1 or 2 to take one, or tell me a time that suits you better.",
+          "delivered": true,
+          "message_id": "sim-0049"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234527",
+      "name": "Peter Novak",
+      "ts": "2026-12-07T09:48:00+04:00",
+      "in": "hello, 2 bed in marina for rent, 90k, viewing saturday",
+      "out": []
+    },
+    {
+      "wa_id": "+971501234528",
+      "name": "Salma Nabil",
+      "ts": "2026-12-07T10:33:00+04:00",
+      "in": "my budget is 1,200,000 AED in business bay, can i see it saturday",
+      "out": [
+        {
+          "to": "+971501234528",
+          "kind": "text",
+          "body": "Thanks. We have units in Business Bay in that range. Two viewing slots are open:\n1. Tue 08 Dec, 10:00\n2. Wed 09 Dec, 10:00\nReply 1 or 2 to take one, or tell me a time that suits you better.",
+          "delivered": true,
+          "message_id": "sim-0050"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234529",
+      "name": "Ravi Menon",
+      "ts": "2026-12-07T11:10:00+04:00",
+      "in": "call me",
+      "out": [
+        {
+          "to": "+971501234529",
+          "kind": "text",
+          "body": "Let me get the duty agent to pick this up. They will reply here, usually within the hour during 09:00-19:00 Sat-Thu, 09:00-12:00 Fri.",
+          "delivered": true,
+          "message_id": "sim-0052"
+        },
+        {
+          "to": "+971500000000",
+          "kind": "agent_note",
+          "body": "Escalation: Ravi Menon (+971501234529). area=- budget=- timing=- deal=- score=0. Reason: asked for a person. Last message: call me",
+          "delivered": true,
+          "message_id": "sim-0051"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234530",
+      "name": "Dalia Sherif",
+      "ts": "2026-12-07T12:25:00+04:00",
+      "in": "عندكم ايه في دبي هيلز؟",
+      "out": [
+        {
+          "to": "+971501234530",
+          "kind": "text",
+          "body": "Hi Dalia Sherif, thanks for messaging Marina & Co. Properties. I can help with three things:\n1. What is available in an area\n2. Prices, fees and paperwork\n3. Booking a viewing\nReply with a number, or just tell me the area, your budget and when you want to look.",
+          "delivered": true,
+          "message_id": "sim-0053"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234530",
+      "name": "Dalia Sherif",
+      "ts": "2026-12-07T12:28:00+04:00",
+      "in": "3 مليون",
+      "out": [
+        {
+          "to": "+971501234530",
+          "kind": "text",
+          "body": "Thanks. We have units in Dubai Hills in that range. Two viewing slots are open:\n1. Tue 08 Dec, 10:00\n2. Wed 09 Dec, 10:00\nReply 1 or 2 to take one, or tell me a time that suits you better.",
+          "delivered": true,
+          "message_id": "sim-0054"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234530",
+      "name": "Dalia Sherif",
+      "ts": "2026-12-07T12:31:00+04:00",
+      "in": "معاينة",
+      "out": [
+        {
+          "to": "+971501234530",
+          "kind": "text",
+          "body": "When would you like to start looking? This week, the weekend, or later?",
+          "delivered": true,
+          "message_id": "sim-0055"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234531",
+      "name": "Marc Dubois",
+      "ts": "2026-12-07T13:40:00+04:00",
+      "in": "hello",
+      "out": [
+        {
+          "to": "+971501234531",
+          "kind": "text",
+          "body": "Hi Marc Dubois, thanks for messaging Marina & Co. Properties. I can help with three things:\n1. What is available in an area\n2. Prices, fees and paperwork\n3. Booking a viewing\nReply with a number, or just tell me the area, your budget and when you want to look.",
+          "delivered": true,
+          "message_id": "sim-0056"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234532",
+      "name": "Nourhan Amin",
+      "ts": "2026-12-07T14:15:00+04:00",
+      "in": "how much for the 2 bed in jbr",
+      "out": [
+        {
+          "to": "+971501234532",
+          "kind": "text",
+          "body": "Hi Nourhan Amin, thanks for messaging Marina & Co. Properties. I can help with three things:\n1. What is available in an area\n2. Prices, fees and paperwork\n3. Booking a viewing\nReply with a number, or just tell me the area, your budget and when you want to look.",
+          "delivered": true,
+          "message_id": "sim-0057"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234533",
+      "name": "Tariq Aziz",
+      "ts": "2026-12-07T15:02:00+04:00",
+      "in": "3 bed",
+      "out": [
+        {
+          "to": "+971501234533",
+          "kind": "text",
+          "body": "Hi Tariq Aziz, thanks for messaging Marina & Co. Properties. I can help with three things:\n1. What is available in an area\n2. Prices, fees and paperwork\n3. Booking a viewing\nReply with a number, or just tell me the area, your budget and when you want to look.",
+          "delivered": true,
+          "message_id": "sim-0058"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234533",
+      "name": "Tariq Aziz",
+      "ts": "2026-12-07T15:06:00+04:00",
+      "in": "for buying",
+      "out": [
+        {
+          "to": "+971501234533",
+          "kind": "text",
+          "body": "Which area are you looking at? We cover Dubai Marina, JVC, Business Bay, Downtown Dubai, JBR and Dubai Hills.",
+          "delivered": true,
+          "message_id": "sim-0059"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234534",
+      "name": "Lena Fischer",
+      "ts": "2026-12-07T16:22:00+04:00",
+      "in": "do you have payment plans?",
+      "out": [
+        {
+          "to": "+971501234534",
+          "kind": "text",
+          "body": "Yes. For residents most banks lend up to 80% of the value up to 5 million AED, and we work with two mortgage brokers who quote in a day. Some off-plan projects also offer a developer payment plan; we will say which listings have one.",
+          "delivered": true,
+          "message_id": "sim-0060"
+        },
+        {
+          "to": "+971501234534",
+          "kind": "text",
+          "body": "Hi Lena Fischer, thanks for messaging Marina & Co. Properties. I can help with three things:\n1. What is available in an area\n2. Prices, fees and paperwork\n3. Booking a viewing\nReply with a number, or just tell me the area, your budget and when you want to look.",
+          "delivered": true,
+          "message_id": "sim-0061"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234535",
+      "name": "Hassan Rizk",
+      "ts": "2026-12-07T17:35:00+04:00",
+      "in": "hi, is the price negotiable and is parking included?",
+      "out": [
+        {
+          "to": "+971501234535",
+          "kind": "text",
+          "body": "On most listings the owner has room to move, usually 2-5% on a sale if the offer is clean and the paperwork is ready. Send me the listing and I will tell you what the owner has accepted before.",
+          "delivered": true,
+          "message_id": "sim-0062"
+        },
+        {
+          "to": "+971501234535",
+          "kind": "text",
+          "body": "Hi Hassan Rizk, thanks for messaging Marina & Co. Properties. I can help with three things:\n1. What is available in an area\n2. Prices, fees and paperwork\n3. Booking a viewing\nReply with a number, or just tell me the area, your budget and when you want to look.",
+          "delivered": true,
+          "message_id": "sim-0063"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234536",
+      "name": "Amal Gerges",
+      "ts": "2026-12-07T18:10:00+04:00",
+      "in": "مش عايز رسايل",
+      "out": [
+        {
+          "to": "+971501234536",
+          "kind": "text",
+          "body": "Understood. I have taken you off the list and you will not hear from me again. If you ever need us, message this number.",
+          "delivered": true,
+          "message_id": "sim-0064"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234537",
+      "name": "Samir Haddad",
+      "ts": "2026-12-07T19:20:00+04:00",
+      "in": "viewing saturday 10",
+      "out": [
+        {
+          "to": "+971501234537",
+          "kind": "text",
+          "body": "Which area are you looking at? We cover Dubai Marina, JVC, Business Bay, Downtown Dubai, JBR and Dubai Hills.",
+          "delivered": true,
+          "message_id": "sim-0065"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234538",
+      "name": "Zeina Touma",
+      "ts": "2026-12-07T23:41:00+04:00",
+      "in": "hello, any 1 bed in marina?",
+      "out": [
+        {
+          "to": "+971501234538",
+          "kind": "text",
+          "body": "Hi Zeina Touma, thanks for messaging Marina & Co. Properties. I can help with three things:\n1. What is available in an area\n2. Prices, fees and paperwork\n3. Booking a viewing\nReply with a number, or just tell me the area, your budget and when you want to look.",
+          "delivered": true,
+          "message_id": "sim-0066"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234539",
+      "name": "Karim Fathy",
+      "ts": "2026-12-08T08:50:00+04:00",
+      "in": "whats the commission",
+      "out": [
+        {
+          "to": "+971501234539",
+          "kind": "text",
+          "body": "For a sale our commission is 2% of the price plus 5% VAT, paid by the buyer at transfer. For a rental it is 5% of the annual rent plus VAT, paid once at signing.",
+          "delivered": true,
+          "message_id": "sim-0067"
+        },
+        {
+          "to": "+971501234539",
+          "kind": "text",
+          "body": "Hi Karim Fathy, thanks for messaging Marina & Co. Properties. I can help with three things:\n1. What is available in an area\n2. Prices, fees and paperwork\n3. Booking a viewing\nReply with a number, or just tell me the area, your budget and when you want to look.",
+          "delivered": true,
+          "message_id": "sim-0068"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234539",
+      "name": "Karim Fathy",
+      "ts": "2026-12-08T08:54:00+04:00",
+      "in": "ok and is it furnished",
+      "out": [
+        {
+          "to": "+971501234539",
+          "kind": "text",
+          "body": "Both exist in most buildings. The listing states furnished or unfurnished, and for rentals we can usually get it furnished for about 5-8% more on the annual rent.",
+          "delivered": true,
+          "message_id": "sim-0069"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234540",
+      "name": "Dina Wahba",
+      "ts": "2026-12-08T09:35:00+04:00",
+      "in": "stop messaging me",
+      "out": [
+        {
+          "to": "+971501234540",
+          "kind": "text",
+          "body": "Understood. I have taken you off the list and you will not hear from me again. If you ever need us, message this number.",
+          "delivered": true,
+          "message_id": "sim-0070"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234541",
+      "name": "Ali Reza",
+      "ts": "2026-12-08T10:48:00+04:00",
+      "in": "2 bed downtown 3.5m buy, viewing next week",
+      "out": [
+        {
+          "to": "+971501234541",
+          "kind": "text",
+          "body": "Thanks. We have units in Downtown Dubai in that range. Two viewing slots are open:\n1. Wed 09 Dec, 10:00\n2. Thu 10 Dec, 10:00\nReply 1 or 2 to take one, or tell me a time that suits you better.",
+          "delivered": true,
+          "message_id": "sim-0071"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234541",
+      "name": "Ali Reza",
+      "ts": "2026-12-08T10:51:00+04:00",
+      "in": "1",
+      "out": [
+        {
+          "to": "+971501234541",
+          "kind": "text",
+          "body": "Booked: Downtown Dubai on Wed 09 Dec, 10:00. I will send a reminder before it. Reply 2 to move it, or ask me anything in the meantime.",
+          "delivered": true,
+          "message_id": "sim-0072"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234542",
+      "name": "Mona Selim",
+      "ts": "2026-12-08T11:30:00+04:00",
+      "in": "saw your listing, budget 1m, marina or jvc",
+      "out": [
+        {
+          "to": "+971501234542",
+          "kind": "text",
+          "body": "Honest answer: the lowest we have in Dubai Marina right now is about AED 1.1m. If you can stretch to that I will send the options; if not, tell me and I will show you the closest area that fits your budget.",
+          "delivered": true,
+          "message_id": "sim-0073"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234542",
+      "name": "Mona Selim",
+      "ts": "2026-12-08T11:33:00+04:00",
+      "in": "jvc then",
+      "out": [
+        {
+          "to": "+971501234542",
+          "kind": "text",
+          "body": "Thanks. We have units in JVC in that range. Two viewing slots are open:\n1. Wed 09 Dec, 10:00\n2. Thu 10 Dec, 10:00\nReply 1 or 2 to take one, or tell me a time that suits you better.",
+          "delivered": true,
+          "message_id": "sim-0074"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234542",
+      "name": "Mona Selim",
+      "ts": "2026-12-08T11:36:00+04:00",
+      "in": "1",
+      "out": [
+        {
+          "to": "+971501234542",
+          "kind": "text",
+          "body": "Booked: JVC on Wed 09 Dec, 10:00. I will send a reminder before it. Reply 2 to move it, or ask me anything in the meantime.",
+          "delivered": true,
+          "message_id": "sim-0075"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234543",
+      "name": "Leila Chahine",
+      "ts": "2026-12-08T12:10:00+04:00",
+      "in": "do you do property management for owners?",
+      "out": [
+        {
+          "to": "+971501234543",
+          "kind": "text",
+          "body": "Hi Leila Chahine, thanks for messaging Marina & Co. Properties. I can help with three things:\n1. What is available in an area\n2. Prices, fees and paperwork\n3. Booking a viewing\nReply with a number, or just tell me the area, your budget and when you want to look.",
+          "delivered": true,
+          "message_id": "sim-0076"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234543",
+      "name": "Leila Chahine",
+      "ts": "2026-12-08T12:14:00+04:00",
+      "in": "i mean taking over the listing and handling the guests",
+      "out": [
+        {
+          "to": "+971501234543",
+          "kind": "text",
+          "body": "I want to get this right. Are you asking about a property we have, or something else?",
+          "delivered": true,
+          "message_id": "sim-0077"
+        }
+      ]
+    },
+    {
+      "wa_id": "+971501234543",
+      "name": "Leila Chahine",
+      "ts": "2026-12-08T12:19:00+04:00",
+      "in": "hello?",
+      "out": [
+        {
+          "to": "+971501234543",
+          "kind": "text",
+          "body": "Let me get the duty agent to pick this up. They will reply here, usually within the hour during 09:00-19:00 Sat-Thu, 09:00-12:00 Fri.",
+          "delivered": true,
+          "message_id": "sim-0079"
+        },
+        {
+          "to": "+971500000000",
+          "kind": "agent_note",
+          "body": "Escalation: Leila Chahine (+971501234543). area=- budget=- timing=- deal=- score=0. Reason: still unclear after one clarifying question. Last message: hello?",
+          "delivered": true,
+          "message_id": "sim-0078"
+        }
+      ]
+    }
+  ]
+}
