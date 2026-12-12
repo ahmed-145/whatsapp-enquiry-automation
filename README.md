@@ -7,12 +7,22 @@ A WhatsApp enquiry system for a small property agency: it answers in seconds at 
 Python 3.10+, standard library only. No install, no key, no account, no network.
 
 ```bash
-make test      # 59 tests, stdlib unittest
+make test      # stdlib unittest
 make demo      # replay 43 synthetic conversations into runs/2026-12-11-run-1/
 make report    # the weekly report from that run
 ```
 
 The demo writes a transcript, a machine-readable run log, a leads CSV, a reminder log and a weekly report. `runs/2026-12-11-run-1/transcript.md` is the one to read.
+
+## Try it in 30 seconds
+
+Run `make serve` and open <http://127.0.0.1:8000>.
+
+Type `I want to buy in Dubai Marina`, `AED 2 million`, and `next week`, then tap `1` to book a viewing.
+
+The console is local-only and unauthenticated by design.
+
+`/webhook` is the same path Meta calls in production. See [console routes](docs/console.md).
 
 ## What the recorded run produced
 
@@ -99,7 +109,7 @@ behind "it saves time".
 ```
 config/agency.json          the agency's own copy and settings
 enquiry/                    the system
-tests/                      59 tests
+tests/                      stdlib unittest suite
 docs/cloud-api.md           going live, rates, ban risk
 docs/sheets-swap.md         SQLite to Google Sheets
 docs/design.md              decisions and trade-offs

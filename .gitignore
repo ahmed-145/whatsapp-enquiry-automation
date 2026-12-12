@@ -4,3 +4,5 @@ __pycache__/
 runs/*/outbound.jsonl
 runs/*/fixtures.json
 .DS_Store
+/console.db
+/outbound.jsonl

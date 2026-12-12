@@ -1,10 +1,11 @@
 PY ?= python3
 RUN ?= runs/2026-12-11-run-1
 
-.PHONY: help test demo report reminders clean
+.PHONY: help test serve demo report reminders clean
 
 help:
 	@echo "make test     run the test suite (stdlib unittest, no install)"
+	@echo "make serve    open the local enquiry console on port 8000"
 	@echo "make demo     replay the synthetic conversations and write $(RUN)"
 	@echo "make report   print the weekly report from the last demo run"
 	@echo "make reminders  run the reminder job for one moment in time (AT=...)"
@@ -12,6 +13,9 @@ help:
 
 test:
 	$(PY) -m unittest discover -s tests -t .
+
+serve:
+	$(PY) -m enquiry.cli serve --port 8000 --db console.db
 
 demo:
 	$(PY) -m enquiry.cli demo --out $(RUN)

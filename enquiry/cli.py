@@ -4,6 +4,7 @@
   python -m enquiry.cli reminders --db runs/2026-12-11-run-1/enquiry.db --at 2026-12-12T09:00
   python -m enquiry.cli report    --db ... --since 2026-12-05 --until 2026-12-12
   python -m enquiry.cli webhook   --port 8080
+  python -m enquiry.cli serve     --port 8000 --db console.db
 """
 from __future__ import annotations
 
@@ -188,6 +189,12 @@ def cmd_webhook(args) -> int:
     return 0
 
 
+def cmd_serve(args) -> int:
+    from .console import serve
+
+    return serve(Config.load(args.config), args.db, args.port)
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="enquiry")
     parser.add_argument("--config", default=None)
@@ -213,6 +220,11 @@ def main(argv: list[str] | None = None) -> int:
     p_wh.add_argument("--port", type=int, default=8080)
     p_wh.add_argument("--db", default="webhook.db")
     p_wh.set_defaults(func=cmd_webhook)
+
+    p_serve = sub.add_parser("serve", help="run the local enquiry console")
+    p_serve.add_argument("--port", type=int, default=8000)
+    p_serve.add_argument("--db", default="console.db")
+    p_serve.set_defaults(func=cmd_serve)
 
     args = parser.parse_args(argv)
     return args.func(args)
