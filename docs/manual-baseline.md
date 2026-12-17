@@ -24,9 +24,9 @@ part this build does. The reminder is counted separately below.
 The recorded run covers 43 enquiries in four days, which is about 75 a week at
 the same rate, or 320 a month. Using the run's own numbers instead:
 
-- 43 enquiries x 4.5 minutes = 194 minutes = **3.2 hours a week** of first
+- 43 enquiries x 4.5 minutes = 194 minutes = **3.2 hours over four days** of first
   reply, qualification and logging.
-- 7 bookings x 1.5 minutes = 10.5 minutes a week of reminders.
+- 7 bookings x 1.5 minutes = 10.5 minutes over four days of reminders.
 
 At 320 enquiries a month, the same 4.5 minutes each is 24 hours a month, which
 is most of a working week spent on the first reply.
@@ -53,12 +53,11 @@ is most of a working week spent on the first reply.
 
 | | Manual | This build |
 | --- | --- | --- |
-| First reply | next working morning | seconds, at any hour |
-| Enquiries captured with area + budget | whoever remembered to write it down | 22 of 43 in the recorded run, every field attributed to the message that gave it |
+| First reply | next working morning | automatic reply on webhook receipt |
+| Enquiries captured with area + budget | whoever remembered to write it down | 18 of 43 in the recorded run, every field attributed to the message that gave it |
 | Viewings booked | depends on the thread | 7 in the run, with 12 reminders sent for them |
 | What it could not answer | invisible | named in the weekly report |
-| Cost | 3.2 hours a week at 43 enquiries | ~$0.85 a month in messages, plus a host |
+| Cost | 3.2 hours over four days at 43 enquiries | About $1.60 a month in the [worked example](cloud-api.md): roughly 640 service replies inside the free tier, plus 100 delivered UAE utility reminders × $0.0157. Hosting is separate. |
 
-The 22 of 43 is the number to be honest about: 21 people gave no area, no
-budget, or only asked a question. That is not a failure of the bot, it is what
-the inbox looks like.
+Of the 43 enquiries, 22 supplied at least one lead field. Of those, 18 supplied
+both area and budget and qualified in the recorded run.

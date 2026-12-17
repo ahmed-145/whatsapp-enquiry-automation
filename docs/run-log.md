@@ -51,11 +51,12 @@ escalation, which is the designed behaviour.
 ## Reproducing it
 
 ```bash
-python3 -m unittest discover -s tests -t .    # 59 tests
+python3 -m unittest discover -s tests -t .    # 62 tests
 python3 -m enquiry.cli demo --out runs/2026-12-11-run-1
 python3 -m enquiry.cli report --db runs/2026-12-11-run-1/enquiry.db \
     --since 2026-12-05 --until 2026-12-11T23:59:59
 ```
 
-The fixtures are deterministic, so the transcript comes out the same on every
-machine. Only the wall-clock time and the `generated_at` field change.
+The fixtures are deterministic, so replay produces the same conversation
+content. Run-specific values can change: elapsed wall-clock time, `generated_at`,
+the `captured_at` timestamps in `leads.csv`, and the transcript header.

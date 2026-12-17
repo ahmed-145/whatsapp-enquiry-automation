@@ -1,28 +1,29 @@
 # WhatsApp enquiry automation — reference build
 
+A small property agency gets a WhatsApp enquiry at 21:40 on a Saturday.
+The reply lands the next morning. By then, the person has messaged three other agencies.
+
+A rules-based WhatsApp assistant answers property enquiries, qualifies leads and books viewings for a small agency.
+
 **This is a reference build on synthetic data. There is no client, no company and no real inbox behind it.** The agency, the areas, the listings, the people and every message in the recorded run are invented. The only real numbers are the ones the code measured on its own run and the WhatsApp rates, which are sourced.
 
-A WhatsApp enquiry system for a small property agency: it answers in seconds at any hour, asks only for what is missing, answers the eight questions the agency answers every day from a config file, captures the lead (area, budget, timing, buy or rent), offers two viewing slots and books one, sends the reminder before the viewing, and reports weekly on what came in, what was booked and what fell through.
+An incoming webhook starts the conversation. The system drops duplicate message IDs, filters spam and honours opt-outs. It answers common questions from eight configured replies and asks only for missing lead details: area, budget, timing and whether the person wants to buy or rent. It offers two viewing slots, books the one selected by `1` or `2`, and sends reminders 24 hours and 2 hours before the viewing. If it still cannot answer after one clarifying question, it hands the conversation to a person. A weekly report counts enquiries and bookings and lists unanswered questions. The system uses rules throughout, with no language model.
 
-Python 3.10+, standard library only. No install, no key, no account, no network.
+## Try it in 60 seconds
+
+From the repo root with Python 3.10+ and Make, run the commands below. The demo uses the standard library and needs no dependency install, account, key, phone number or external network connection.
 
 ```bash
-make test      # stdlib unittest
+make test
 make demo      # replay 43 synthetic conversations into runs/2026-12-11-run-1/
-make report    # the weekly report from that run
+make serve
 ```
 
-The demo writes a transcript, a machine-readable run log, a leads CSV, a reminder log and a weekly report. `runs/2026-12-11-run-1/transcript.md` is the one to read.
+Open <http://127.0.0.1:8000>. Send `I want to buy in Dubai Marina`, then `AED 2 million`. When the two slots appear, send `1` to book the first.
 
-## Try it in 30 seconds
+The unauthenticated console binds only to `127.0.0.1`. `/webhook` is the same path Meta calls in production. See [console routes](docs/console.md).
 
-Run `make serve` and open <http://127.0.0.1:8000>.
-
-Type `I want to buy in Dubai Marina`, `AED 2 million`, and `next week`, then tap `1` to book a viewing.
-
-The console is local-only and unauthenticated by design.
-
-`/webhook` is the same path Meta calls in production. See [console routes](docs/console.md).
+Prefer to read the conversation? Open the [recorded transcript](runs/2026-12-11-run-1/transcript.md). The demo also writes a machine-readable run log, a leads CSV, a reminder log and a weekly report. Run `make report` to print that report.
 
 ## What the recorded run produced
 
@@ -33,7 +34,7 @@ The console is local-only and unauthenticated by design.
 | Messages sent by the system | 88 to customers, 3 escalation notes to the duty agent |
 | Enquiries that got a reply | 43 of 43 |
 | Leads captured (at least one field) | 22 |
-| Leads qualified (area + budget + timing) | 18 |
+| Leads qualified (score 50+, in practice area + budget) | 18 |
 | Viewings booked | 7 |
 | Reminders sent | 12 (7 at −24h, 5 at −2h, none sent twice) |
 | Handed to a person | 3 |
@@ -42,7 +43,7 @@ The console is local-only and unauthenticated by design.
 | Duplicate deliveries dropped | 2 |
 | Spam filtered with no reply | 1 |
 | Questions it could not answer | 2, named in the weekly report |
-| Whole run | 0.206 s, as recorded in `run-log.json` |
+| Wall clock for the local replay of 43 conversations | 0.206 s on the machine that recorded the run, from [`run-log.json`](runs/2026-12-11-run-1/run-log.json). WhatsApp delivery and per-reply latency were not measured. |
 
 ## How it works
 
@@ -81,7 +82,8 @@ Everything customer-facing is in `config/agency.json`: the agency name, the
 areas and their aliases (English and Arabic), the price range per area so the
 bot can be honest about the cheapest unit, the menu, the eight questions and
 answers, viewing days and times, the reminder wording per offset, opening hours
-and the handoff number. The code does not contain a single property fact.
+and the handoff number. The answer text lives in config. The fixture conversations
+in `enquiry/make_fixtures.py` use invented property details.
 
 ## Pointing it at real WhatsApp
 
@@ -91,10 +93,12 @@ reminder, and the number question. That last one is not always "get a new
 number": a line already on the WhatsApp Business app can be kept through Meta's
 coexistence flow, which runs through an eligible Solution Partner or Tech
 Provider rather than self-service. A number on personal WhatsApp cannot be
-moved, so the pilot runs on a dedicated test number. It also has the current
-per-message rates (UAE service $0.0157, Egypt $0.0036 after 1,000 free service
-messages a month) and, plainly, why automating a personal number with an
-unofficial library gets the line banned.
+moved, so the pilot runs on a dedicated test number. For its worked example,
+the guide used service rates of $0.0157 per message in the UAE and $0.0036 in
+Egypt after 1,000 free service messages a month, taken from
+[Meta’s rate card](https://developers.facebook.com/docs/whatsapp/pricing/) on
+11 December 2026. The guide also explains why automating a personal number
+with an unofficial library gets the line banned.
 
 ## What it does not do
 
@@ -103,6 +107,18 @@ negotiation, contracts, payment or CRM sync. No outbound marketing: it only
 replies inside a conversation someone started. See `docs/design.md` for the
 reasoning and the trade-offs, and `docs/manual-baseline.md` for the arithmetic
 behind "it saves time".
+
+## What the tests cover
+
+`make test` runs 62 tests with Python’s standard-library `unittest`. The suite has no third-party dependencies.
+
+| File | Tests | What it checks |
+| --- | ---: | --- |
+| `tests/test_nlu.py` | 27 | Normalises Arabic diacritics and Arabic-Indic digits, recognises intent and opt-outs in both languages, and picks the longest matching area alias. Parses timing and budgets expressed in millions, thousands, Arabic or with a currency word. Keeps `3 bed` out of the budget field, requires shouting as well as a link for link-based spam detection, and leaves an unknown question unanswered. |
+| `tests/test_pipeline.py` | 19 | Checks opening hours, including Friday afternoon closure, the menu, and reaching viewing slots without it. Covers booking with either reply, moving a booking, confirming without rebooking, and sending the below-cheapest-unit answer only once. Drops duplicate deliveries, stays silent after opt-out confirmation, sends escalations to the handoff number, gives spam no reply, and hands an unclear enquiry to a person after one clarifying question. |
+| `tests/test_transport.py` | 7 | Round-trips a webhook, reads an interactive reply, ignores status callbacks and handles an empty payload. Checks the transcript line, sheet row order against the header, and blank cells for missing fields. |
+| `tests/test_reminders.py` | 6 | Nothing goes out early. The 24-hour reminder fires once, the 2-hour reminder has its own wording, and past viewings and cancelled bookings are skipped. |
+| `tests/test_console.py` | 3 | A webhook persists a lead that appears on the dashboard, an empty dashboard loads, and a duplicate webhook returns no second reply. |
 
 ## Layout
 
