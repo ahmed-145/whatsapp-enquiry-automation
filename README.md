@@ -132,7 +132,6 @@ docs/design.md              decisions and trade-offs
 docs/run-log.md             the recorded run, and how to reproduce it
 docs/manual-baseline.md     what the manual version costs
 runs/2026-12-11-run-1/      transcript, run log, leads, reminders, weekly report
-PRD.md                      the product requirements
 ```
 
 MIT licensed.
