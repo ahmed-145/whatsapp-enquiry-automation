@@ -6,3 +6,7 @@ runs/*/fixtures.json
 .DS_Store
 /console.db
 /outbound.jsonl
+
+# PRDs live in the private plan repo
+PRD*.md
+*prd*.md
