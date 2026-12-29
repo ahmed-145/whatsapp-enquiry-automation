@@ -31,11 +31,10 @@ def weekly(store: Store, since: datetime, until: datetime, handoff_phone: str = 
     ).fetchone()[0]
 
     leads = [dict(r) for r in q("SELECT * FROM leads").fetchall()]
-    captured = [l for l in leads if l["area"] or l["budget_aed"] or l["timing"]]
-    qualified = [l for l in leads if (l["score"] or 0) >= 50]
-    booked = [l for l in leads if l["status"] == "booked"]
-    escalated = [l for l in leads if l["status"] == "escalated"]
-    opted_out = [l for l in leads if l["status"] == "opted_out"]
+    captured = [lead for lead in leads if lead["area"] or lead["budget_aed"] or lead["timing"]]
+    qualified = [lead for lead in leads if (lead["score"] or 0) >= 50]
+    escalated = [lead for lead in leads if lead["status"] == "escalated"]
+    opted_out = [lead for lead in leads if lead["status"] == "opted_out"]
 
     bookings = [dict(r) for r in q("SELECT * FROM bookings WHERE created_at >= ? AND created_at < ?", (lo, hi)).fetchall()]
     reminders = q(

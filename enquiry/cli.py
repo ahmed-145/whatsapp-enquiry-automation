@@ -15,7 +15,6 @@ import time
 from datetime import datetime, timedelta
 from http.server import BaseHTTPRequestHandler, HTTPServer
 from pathlib import Path
-from zoneinfo import ZoneInfo
 
 from . import make_fixtures, report as report_mod, reminders as reminders_mod
 from .config import Config
@@ -79,7 +78,7 @@ def cmd_demo(args) -> int:
     # -- artefacts --------------------------------------------------------
     leads = [dict(r) for r in store.conn.execute("SELECT * FROM leads ORDER BY created_at").fetchall()]
     with open(out_dir / "leads.csv", "w", newline="", encoding="utf-8") as fh:
-        writer = csv.writer(fh)
+        writer = csv.writer(fh, lineterminator="\n")
         writer.writerow(LEAD_COLUMNS)
         for lead in leads:
             writer.writerow(sheet_row(lead))
@@ -115,7 +114,7 @@ def cmd_demo(args) -> int:
     current = None
     for item in timeline:
         if item["wa_id"] != current:
-            lead = next((l for l in leads if l["wa_id"] == item["wa_id"]), {})
+            lead = next((lead_row for lead_row in leads if lead_row["wa_id"] == item["wa_id"]), {})
             current = item["wa_id"]
             lines.append("")
             lines.append(f"## {item['name']} ({item['wa_id']})")

@@ -1,0 +1,18 @@
+{
+  "enquiries": 43,
+  "messages_in": 65,
+  "messages_out": 88,
+  "enquiries_with_a_reply": 43,
+  "leads_captured": 22,
+  "leads_qualified": 18,
+  "bookings": 7,
+  "reminders_sent": 12,
+  "escalated_to_a_person": 3,
+  "opted_out": 4,
+  "handled_without_a_person": 40,
+  "duplicate_deliveries_dropped": 2,
+  "spam_filtered": 1,
+  "unanswered_questions": 2,
+  "conversations": 43,
+  "escalation_notes": 3
+}

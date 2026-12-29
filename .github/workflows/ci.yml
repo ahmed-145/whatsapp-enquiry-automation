@@ -18,3 +18,11 @@ jobs:
         run: python -m enquiry.cli demo --out /tmp/run-check
       - name: Report is not empty
         run: test -s /tmp/run-check/weekly-report.md
+      - name: Sample regression
+        run: python -m unittest tests.test_regression_sample -v
+      - name: Upload recorded run
+        uses: actions/upload-artifact@v4
+        with:
+          name: recorded-run
+          path: /tmp/run-check/
+          if-no-files-found: error

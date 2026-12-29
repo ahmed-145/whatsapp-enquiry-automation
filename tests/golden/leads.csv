@@ -1,0 +1,44 @@
+captured_at,wa_id,name,area,budget_aed,timing,deal_type,score,status
+2026-12-11T14:17:46+00:00,+971501234501,Sara Al Marzooqi,Dubai Marina,1200000,this_week,,90,booked
+2026-12-11T14:17:46+00:00,+971501234502,James Whitfield,Business Bay,1800000,weekend,,80,booking_offered
+2026-12-11T14:17:46+00:00,+971501234503,Fatima Hassan,JVC,700000,tomorrow,,80,booking_offered
+2026-12-11T14:17:46+00:00,+971501234504,Omar Khalil,,,,,0,new
+2026-12-11T14:17:46+00:00,+971501234505,Priya Nair,,,,,0,new
+2026-12-11T14:17:46+00:00,+971501234506,Daniel Osei,JVC,900000,,,65,booking_offered
+2026-12-11T14:17:46+00:00,+971501234507,Layla Ibrahim,Downtown Dubai,1600000,,,65,booking_offered
+2026-12-11T14:17:46+00:00,+971501234508,Ahmed Salem,,,,,0,opted_out
+2026-12-11T14:17:46+00:00,+971501234509,Nadia Farouk,,,,,0,escalated
+2026-12-11T14:17:46+00:00,+971501234510,Tom Becker,JBR,2000000,asap,,90,booked
+2026-12-11T14:17:46+00:00,+971501234511,Mariam Al Suwaidi,,,,rent,10,new
+2026-12-11T14:17:46+00:00,+971501234512,Karan Mehta,,,,,0,new
+2026-12-11T14:17:46+00:00,+971501234513,Grace Mensah,Dubai Marina,1500000,tomorrow,,80,booking_offered
+2026-12-11T14:17:46+00:00,+971501234514,Yousef Haddad,,,,,0,new
+2026-12-11T14:17:46+00:00,+971501234515,Elena Petrova,Dubai Marina,,,,35,new
+2026-12-11T14:17:46+00:00,+971501234516,Bilal Chaudhry,JVC,650000,,rent,75,booking_offered
+2026-12-11T14:17:46+00:00,+971501234517,Sophie Laurent,,,,buy,10,new
+2026-12-11T14:17:46+00:00,+971501234518,Mohamed Adel,Business Bay,1500000,this_week,,90,booked
+2026-12-11T14:17:46+00:00,+971501234519,Rania Mostafa,,,,,0,new
+2026-12-11T14:17:46+00:00,+971501234520,Chris Doyle,,,,,0,spam
+2026-12-11T14:17:46+00:00,+971501234521,Aisha Rahman,Dubai Hills,3000000,,buy,85,booked
+2026-12-11T14:17:46+00:00,+971501234522,Victor Nguyen,,,,,0,opted_out
+2026-12-11T14:17:46+00:00,+971501234523,Hala Zayed,,,,,0,new
+2026-12-11T14:17:46+00:00,+971501234524,Faisal Al Qahtani,Dubai Marina,2000000,,,65,new
+2026-12-11T14:17:46+00:00,+971501234525,Isabel Costa,Dubai Marina,800000,,,65,new
+2026-12-11T14:17:46+00:00,+971501234526,Yusra Khan,JVC,50000,weekend,rent,100,booked
+2026-12-11T14:17:46+00:00,+971501234527,Peter Novak,Dubai Marina,90000,weekend,rent,90,booking_offered
+2026-12-11T14:17:46+00:00,+971501234528,Salma Nabil,Business Bay,1200000,weekend,,80,booking_offered
+2026-12-11T14:17:46+00:00,+971501234529,Ravi Menon,,,,,0,escalated
+2026-12-11T14:17:46+00:00,+971501234530,Dalia Sherif,Dubai Hills,3000000,,,65,booking_offered
+2026-12-11T14:17:46+00:00,+971501234531,Marc Dubois,,,,,0,new
+2026-12-11T14:17:46+00:00,+971501234532,Nourhan Amin,JBR,,,,35,new
+2026-12-11T14:17:46+00:00,+971501234533,Tariq Aziz,,,,buy,10,new
+2026-12-11T14:17:46+00:00,+971501234534,Lena Fischer,,,,,0,new
+2026-12-11T14:17:46+00:00,+971501234535,Hassan Rizk,,,,,0,new
+2026-12-11T14:17:46+00:00,+971501234536,Amal Gerges,,,,,0,opted_out
+2026-12-11T14:17:46+00:00,+971501234537,Samir Haddad,,,weekend,,15,new
+2026-12-11T14:17:46+00:00,+971501234538,Zeina Touma,Dubai Marina,,,,35,new
+2026-12-11T14:17:46+00:00,+971501234539,Karim Fathy,,,,,0,new
+2026-12-11T14:17:46+00:00,+971501234540,Dina Wahba,,,,,0,opted_out
+2026-12-11T14:17:46+00:00,+971501234541,Ali Reza,Downtown Dubai,3500000,next_week,buy,100,booked
+2026-12-11T14:17:46+00:00,+971501234542,Mona Selim,JVC,1000000,,,75,booked
+2026-12-11T14:17:46+00:00,+971501234543,Leila Chahine,,,,,0,escalated
